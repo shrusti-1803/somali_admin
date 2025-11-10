@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "843225677708",
+    "project_id": "somalipolls-34548",
+    "storage_bucket": "somalipolls-34548.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843225677708:android:d7208e946cae6f2469e0a9",
+        "android_client_info": {
+          "package_name": "com.devroben.somalipolls"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843225677708-4ile4m8ei2p9kl29d5d3o6f6bqlmhghi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devroben.somalipolls",
+            "certificate_hash": "e4b0f4aa56fab537354d62baff98ee085d654d6d"
+          }
+        },
+        {
+          "client_id": "843225677708-cmthc0e0gg98or5th2j7ukra3o3q6t3l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLUHVCFcUP1N7-DVbljRl_fe-2hO-pxXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843225677708-cmthc0e0gg98or5th2j7ukra3o3q6t3l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "843225677708-23ib6fpipkqmh7rrntphgbj3ugc65ast.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.somaliWeb"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843225677708:android:fb329080ccf2c96b69e0a9",
+        "android_client_info": {
+          "package_name": "com.example.somali_web"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843225677708-cmthc0e0gg98or5th2j7ukra3o3q6t3l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLUHVCFcUP1N7-DVbljRl_fe-2hO-pxXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843225677708-cmthc0e0gg98or5th2j7ukra3o3q6t3l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "843225677708-23ib6fpipkqmh7rrntphgbj3ugc65ast.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.somaliWeb"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

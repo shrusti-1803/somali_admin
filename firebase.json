@@ -1,0 +1,47 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "somalipolls-34548",
+          "appId": "1:843225677708:android:fb329080ccf2c96b69e0a9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "somalipolls-34548",
+          "configurations": {
+            "android": "1:843225677708:android:fb329080ccf2c96b69e0a9",
+            "ios": "1:843225677708:ios:28dfed2e9475a03369e0a9",
+            "web": "1:843225677708:web:7785bc41a6042c9569e0a9"
+          }
+        }
+      }
+    }
+  },
+  "functions": {
+    "source": "function",
+    "ignore": [
+      "node_modules",
+      ".git",
+      "firebase-debug.log",
+      "firebase-debug.*.log",
+      "*.local"
+    ]
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
